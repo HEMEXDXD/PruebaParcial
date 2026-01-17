@@ -2,13 +2,13 @@
 
 ## 🌐 URL Pública (Firebase Hosting)
 **[Ver proyecto en línea](https://proyectos-tecnologicos-8f9c1.web.app)**  
-&gt; Reemplaza `tudominio.web.app` con tu URL real de Firebase Hosting.
+&gt; Paginaweb `https://proyectos-tecnologicos-8f9c1.web.app` 
 
 ---
 
 ## 📦 Repositorio GitHub
 **[Ver código fuente]( https://github.com/HEMEXDXD/PruebaPacrcial)**   
-&gt; Reemplaza `tuusuario` y `sistemas-tecnologicos` con tu repositorio real.
+&gt; github `tuusuario` y `sistemas-tecnologicos` con tu repositorio real.
 
 ---
 
