@@ -1,0 +1,111 @@
+/* === TARJETA ELEGANTE CON ICONOS DE REACT === */
+
+.project-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 40px rgba(180, 197, 228, 0.2);
+}
+
+/* === HEADER CON ICONO GRANDE Y CENTRADO === */
+.card-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2.5rem; /* más espacio */
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px 16px 0 0; /* solo arriba redondeado */
+  margin-bottom: 1.5rem; /* separación del contenido */
+}
+
+.card-content {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.card-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+
+.card-content .area {
+  font-size: 1rem;
+  color: var(--steel);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.card-content .description {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* === ICONOS DE REACT (más grandes y centrados) === */
+.card-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem; /* más espacio */
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px 16px 0 0; /* solo arriba redondeado */
+  margin-bottom: 2rem; /* más separación */
+}
+
+.card-content {
+  text-align: center;
+  padding: 2rem;
+}
+
+.card-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem; /* título más grande */
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.card-content .area {
+  font-size: 1.1rem; /* área más grande */
+  color: var(--steel);
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+
+.card-content .description {
+  font-size: 1.1rem; /* descripción más grande */
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.card-overlay {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.badge {
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.badge.impact.alto { background: #ef4444; }
+.badge.impact.medio { background: #f59e0b; color: #000; }
+.badge.impact.bajo { background: #6b7280; }
+
+.badge.status.finalizado { background: #10b981; }
+.badge.status.en-desarrollo { background: #f59e0b; color: #000; }
+.badge.status.propuesto { background: #3b82f6; }
